@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dompurify": "^3.2.6",
+    "markdown-it": "^14.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "rehype-raw": "^6.1.1"
+  },
+  "name": "frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "parcel index.html --open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "buffer": "^6.0.3",
+    "parcel": "^2.15.4"
+  }
+}
